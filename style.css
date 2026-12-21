@@ -27,6 +27,7 @@ main.projetos {
   max-width: 700px;
   margin: 40px auto 0;
   padding: 0 24px;
+  align-items: streatch;
 }
 
 .card {
@@ -36,10 +37,11 @@ main.projetos {
   padding: 16px;
   text-align: left;
 }
-.card img { width: 100%; margin-bottom: 12px; border-radius: 8px; }
+.card img { width: 100%; margin-bottom: 12px; border-radius: 8px; height: 200px; object-fit: cover; object-position: top;}
 .card a { color: #fff; text-decoration: underline; }
 .card a:hover { color: #ff3b3b; }
 
 .voltar { display: inline-block; margin-top: 32px; color: #fff; }
 .redes { display: flex; justify-content: center; gap: 24px; margin: 40px 0; }
 .redes img { width: 32px; }
+.redes a { color: #fff;}
